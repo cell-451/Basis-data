@@ -1,0 +1,299 @@
+*,
+html{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(21, 20, 20);
+    padding-top: 80px;
+    margin: auto;
+    
+}
+
+.home{
+  background-image:url(wallpaper.jpg);
+  background-size: cover;
+  padding-top: 80px;
+}
+
+.me{
+    background-image:url(wallpaper\ 2.jpg);
+ 
+}
+
+.post{
+  background-image:url(wallpaper.jpg);
+  background-size: cover;
+  padding-top: 80px;
+  margin: auto
+}
+
+
+.header1{
+    font-size: 100px;
+    height: 200px; ;
+    color: white
+}
+
+.navbar{
+    background: transparent;
+   backdrop-filter: blur(16px);
+    width: 150%;
+    height: 74px;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}.navbar a:hover {
+  color: #c7a15a;    
+  transition: 0.3s;
+}
+
+.navbar a.active {
+  color: #c7a15a;
+
+}
+
+.ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.List{
+    list-style-type: none;
+    padding: 20px;
+    margin: 5px;
+    color: white;
+   
+}
+
+.navbar a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.listabout{
+    height: 250px;
+    width: 400px;
+    list-style: none;;
+    align-items: center;
+    font-style: normal;
+    font-weight: bold;
+    margin: px;
+}
+
+.spasi{
+    height: 200px;
+}
+
+.listabout {
+    color: white;
+    list-style-type: none;   
+    margin-bottom: 25px;     
+    font-weight: bold;       
+}
+
+
+.desc {
+    margin-top: 8px;         
+    font-weight: normal;     
+    line-height: 1.5; 
+    color: white;       
+}
+
+.card {
+  /* Add shadows to create the "card" effect */
+  box-shadow: 500px rgba(0,0,0,0.2);
+  transition: scale(600.0);
+    background: transparent;
+   backdrop-filter: blur(10px);
+}
+
+/* On mouse-over, add a deeper shadow */
+.card:hover {
+  box-shadow: 300px rgba(0,0,0,0.2);
+}
+
+/* Add some padding inside the card container */
+.container {
+  padding: 2px 16px;
+  color: white;
+}
+
+.cardkecil {
+  /* Add shadows to create the "card" effect */
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  transition:  scale(600.0);
+  width: 350px;
+}
+
+/* On mouse-over, add a deeper shadow */
+.card:hover {
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+}
+
+/* Add some padding inside the card container */
+.container {
+  padding: 2px 16px;
+}
+
+
+.intro-container {
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  height: 100vh;           
+}
+
+.Intro {
+  font-size: 150px;
+  color: white;
+  font-weight: bold;
+}
+
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+  background: rgba(21, 20, 20, 0.4);  
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  color: white;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+
+
+
+.footer-col {
+  flex: 1;
+  margin: 0 20px;
+}
+
+.footer h2, 
+.footer h3 {
+  color: white; 
+  margin-bottom: 15px;
+}
+
+.footer p {
+  line-height: 1.6;
+}
+
+
+.btn {
+  margin-top: 15px;
+  padding: 12px 24px;
+  background-color: #c7a15a;
+  border: 1px;
+  cursor: pointer;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-decoration: none;   
+  color: black;            
+  display: inline-block;
+}
+
+.btn:hover {
+  background-color: #000000;
+  color: white;            
+  transition: 0.3s;        
+}
+
+.Img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+
+  
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 85%, rgba(0,0,0,0) 100%);
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+
+  mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 85%, rgba(0,0,0,0) 100%);
+  mask-repeat: no-repeat;
+  mask-size: 100% 100%;
+}
+
+.social{
+  justify-content: center;
+  align-items: center;
+
+}
+
+.bodys{
+  background-image: url(storm.jpg);
+}
+.social{
+  margin-top: 5px;
+  padding: 12x 24px;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.basisdata{
+  color: white;
+}
+
+.teks{
+  font-size: medium;
+  color: white;
+  padding: 50px;
+  word-spacing: 2.5px;
+}
+
+.btnn{
+  margin-top: 15px;
+  padding: 12px 24px;
+  background-color: #c7a15a;
+  border: 1px;
+  cursor: pointer;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-decoration: none;   
+  color: black;            
+  display: inline-block;
+  position: fixed;    /* supaya selalu nempel */
+  bottom: 20px;       /* jarak dari bawah */
+  right: 20px;        /* jarak dari kanan */
+  display: flex;
+  gap: 10px;
+}
+
+.btnn:hover {
+  background-color: #000000;
+  color: white;            
+  transition: 0.3s;        
+}
+
+.button-container {
+  position: fixed;       
+  bottom: 20px;          
+  right: 20px;        
+  display: flex;
+  gap: 10px;           
+}
+
+.sosmed-container {
+  display: flex;
+  justify-content: center; /* rata tengah horizontal */
+  align-items: center;     /* rata tengah vertical */
+  gap: 40px;               /* jarak antar logo */
+  margin-top: 400px;
+}
+
+.social {
+  transition: 0.3s;
+  margin-bottom: 20rem;
+}
+
+.social:hover {
+  transform: scale(1.1); /* efek zoom kalau di-hover */
+}
+Coba rapihkan semua nya dari px menjadi rem..sesuai dengan ukuran px nya
+
